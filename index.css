@@ -1,6 +1,5 @@
 * {
     padding: 0;
-    max-width: 0;
 }
 
 body {
@@ -14,6 +13,8 @@ body {
 }
 
 .main-canvas {
-    border: 6px solid #dd1414;
-    background-color: #ffff;
+    border: 5px solid rgb(133, 104, 104);
+    background-color: #ccc;
+    width: 924px;
+    height: 576px;
 }

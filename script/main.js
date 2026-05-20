@@ -1,0 +1,2 @@
+// Lancement du jeu
+animate();
